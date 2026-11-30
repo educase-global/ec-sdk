@@ -94,7 +94,8 @@ const EC_SDK = function (lib) {
     DynamicDesign: lib.DynamicDesign,
     ZohoDesk: lib.ZohoDesk,
     HouseManagement: lib.HouseManagement,
-    HostelManagement: lib.HostelManagement
+    HostelManagement: lib.HostelManagement,
+    SupportDesk: lib.SupportDesk,
   }
 }
 ///////////////////////////Public Functions ENDS////////////////////////////////
