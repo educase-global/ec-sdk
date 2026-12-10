@@ -96,7 +96,8 @@ const EC_SDK = function (lib) {
     HouseManagement: lib.HouseManagement,
     SupportDesk: lib.SupportDesk,
     HostelManagement: lib.HostelManagement,
-    FormBuilder: lib.FormBuilder
+    FormBuilder: lib.FormBuilder,
+    ExpenseManager: lib.ExpenseManager
   }
 }
 ///////////////////////////Public Functions ENDS////////////////////////////////
