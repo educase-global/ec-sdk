@@ -96,6 +96,7 @@ const EC_SDK = function (lib) {
     HouseManagement: lib.HouseManagement,
     HostelManagement: lib.HostelManagement,
     SupportDesk: lib.SupportDesk,
+    AiText: lib.AiText,
   }
 }
 ///////////////////////////Public Functions ENDS////////////////////////////////
