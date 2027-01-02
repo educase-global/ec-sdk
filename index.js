@@ -99,7 +99,8 @@ const EC_SDK = function (lib) {
     FormBuilder: lib.FormBuilder,
     ExpenseManager: lib.ExpenseManager,
     AiText: lib.AiText,
-    BranchPerformance: lib.BranchPerformance
+    BranchPerformance: lib.BranchPerformance,
+    StaffEvaluation: lib.StaffEvaluation
   }
 }
 ///////////////////////////Public Functions ENDS////////////////////////////////
